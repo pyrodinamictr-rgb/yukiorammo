@@ -1,0 +1,36 @@
+# Ortam Değişkenleri ve Gizli Anahtarlar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+*.pfx
+
+# Bağımlılıklar ve Node
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+
+# Veritabanı, Yedekler ve Loglar
+*.db
+*.db.bak
+*.db-*
+*.sqlite
+*.sql
+tests/*.db
+logs/
+*.log
+backups/
+.DS_Store
+Thumbs.db
+
+# Public Repo Hardening — keep only core MMO systems, commands & assets
+*.txt
+scripts/
+audit_emojis.ts
+sanitize_all_remaining.ts
+sanitize_lootTable.ts
+sanitize_monsters.ts
+ecosystem.config.cjs
